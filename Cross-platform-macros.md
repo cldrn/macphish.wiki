@@ -1,9 +1,9 @@
 There are directives in Office for Mac that can be used to create cross platform macros:
 ```
 #If MAC_OFFICE_VERSION >=15 Then
-  ' We are running Mac 15+
+  ' We are running Office 2016 for Mac
 #Else
-  ' We are not running Mac 15+
+  ' Not Office 2016, no sandbox
 #End If
 ````
 ```
