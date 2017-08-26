@@ -1,0 +1,1 @@
+Office 2016 for Mac runs inside an App Sandbox that prevents unauthorized access to user files even if they allow macro execution. This severely reduces the risk of malicious Office macros among Mac users.
