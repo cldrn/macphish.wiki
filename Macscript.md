@@ -1,0 +1,1 @@
+The function Macscript can be used to execute code in a few different ways:
