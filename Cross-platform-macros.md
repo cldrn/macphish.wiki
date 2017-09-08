@@ -13,3 +13,5 @@ There are directives in Office for Mac that can be used to create cross platform
   ' Place your Windows macro here
 #End If
 ```
+
+Macphish will automatically generate a cross platform template so you can insert your own payload for Windows if desired.
