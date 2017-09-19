@@ -5,6 +5,8 @@ This opens a window for abuse as attackers can request access to files without k
 
 PoC: <https://drive.google.com/open?id=0BzPR8exG0kt6VzlaWVVJdEtNR0k>
 
+Note: After some 'general hardening' applied to Office for Mac, the document must also be inside anywhere (including sub folders) of the Documents folder. 
+
 ## Abusing user permissions
 Permissions granted by GrantAccessToMultipleFiles() are global meaning that any document can request file permissions and the answer is saved permanently for every other document. And to make it more interesting, the function only asks once for the permissions, later requests will simply return the saved answer but will not yield the dialog again. If a legitimate macro has been granted access before, malicious macros can abuse these previously granted permissions to access user files. Since there is no limitations on the number of paths in the function, malicious macros can programmatically check known file paths with previously granted permissions to look for accessible files. It is important to note that permissions for folders are recursive, which allows access to any sub folder without additional notifications.
 
